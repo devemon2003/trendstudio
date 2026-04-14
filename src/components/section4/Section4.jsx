@@ -11,7 +11,7 @@ const Section3 = ({ title, text }) => {
     <div className='py-20 md:py-32 px-4 md:px-8 bg-[#FCF9F7] w-full'>
 
       <div className='flex flex-col md:flex-row items-start md:items-center justify-between max-w-7xl mx-auto mb-10 gap-6'>
-        
+
         <h2 className='lg:text-[48px] md:text-[40px] text-[28px] font-black'>
           {title}
         </h2>
@@ -21,24 +21,26 @@ const Section3 = ({ title, text }) => {
             {text}
           </h2>
 
-          <div className='flex items-center gap-2'>
-            <button
-              ref={prevRef}
-              className="w-9 h-9 md:w-10 md:h-10 rounded-full bg-[#222222] text-white 
+          <div className='hidden md:block'>
+            <div className='flex items-center gap-2'>
+              <button
+                ref={prevRef}
+                className="w-9 h-9 md:w-10 md:h-10 rounded-full bg-[#222222] text-white 
               flex items-center justify-center text-lg md:text-xl 
               hover:bg-[#444444] transition"
-            >
-              ‹
-            </button>
+              >
+                ‹
+              </button>
 
-            <button
-              ref={nextRef}
-              className="w-9 h-9 md:w-10 md:h-10 rounded-full bg-[#222222] text-white 
+              <button
+                ref={nextRef}
+                className="w-9 h-9 md:w-10 md:h-10 rounded-full bg-[#222222] text-white 
               flex items-center justify-center text-lg md:text-xl 
               hover:bg-[#444444] transition"
-            >
-              ›
-            </button>
+              >
+                ›
+              </button>
+            </div>
           </div>
         </div>
       </div>
